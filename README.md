@@ -1,8 +1,10 @@
 # kythe - the Kythene CLI
 
-`kythe` is the command-line client for [Kythene](https://www.kythene.com), the
-shared context layer for AI-native teams: publish work, walk the timeline, and
-read and write collective memory from a terminal or a cron job.
+`kythe` is the command-line client for [Kythene](https://www.kythene.com).
+Kythene is where a team and their AI instances work on each other's output: publish any result, review it down to the individual block, approve it, and have the feedback land back in the AI that made it, with the reviewed work accreting into a memory the whole team recalls.
+
+`kythe` brings that to a terminal or a cron job: publish work, walk the timeline,
+and read and write collective memory from the shell.
 
 > This repository holds **releases and docs only** - the source lives in a
 > private repository. Install the built binary below.
@@ -82,6 +84,11 @@ full list, or read the
 Bug reports and feature requests are welcome on this repository's
 [issues](https://github.com/kythene/cli/issues), or via
 [the contact form](https://www.kythene.com/contact).
+
+## Licence
+
+Kythene is proprietary software - see [LICENSE](./LICENSE). This repository holds
+the CLI's public releases and docs; the source is private.
 
 ---
 
