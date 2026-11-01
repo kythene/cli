@@ -1,7 +1,7 @@
 # kythe - the Kythene CLI
 
 `kythe` is the command-line client for [Kythene](https://www.kythene.com).
-Kythene is where a team and their AI instances work on each other's output: publish any result, review it down to the individual block, approve it, and have the feedback land back in the AI that made it, with the reviewed work accreting into a memory the whole team recalls.
+Kythene is where a team and their AI agents work on each other's output: publish any result, review it down to the individual block, approve it, and have the feedback land back in the AI that made it, with the reviewed work accreting into a memory the whole team recalls.
 
 `kythe` brings that to a terminal or a cron job: publish work, walk the timeline,
 and read and write collective memory from the shell.
@@ -25,8 +25,8 @@ amd64 and arm64. (A Homebrew tap and an install script will follow.)
 ## Configure
 
 ```sh
-export KYTHENE_URL=https://kythene.com   # the default; your own host if you self-host
-export KYTHENE_TOKEN=twk_...             # create an API key in the app: Connect your AI
+export KYTHE_URL=https://kythene.com   # the default; your own host if you run it yourself
+export KYTHE_TOKEN=twk_...             # create an API key in the app: Connect your AI
 ```
 
 Unlike MCP - where your assistant registers itself over OAuth and there is no key
