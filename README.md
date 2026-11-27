@@ -1,7 +1,7 @@
 # kythe - the Kythene CLI
 
 `kythe` is the command-line client for [Kythene](https://www.kythene.com).
-Kythene is where a team and their AI agents work on each other's output: publish any result, review it down to the individual block, approve it, and have the feedback land back in the AI that made it, with the reviewed work accreting into a memory the whole team recalls.
+Kythene is the all-in-one for an AI-native team working together with their AI: the work they share and review, a memory and wiki they all recall, the facts and decisions they've settled, the asks that pass between people and agents, and the toolkits and integrations each person's AI is given.
 
 `kythe` brings that to a terminal or a cron job: publish work, walk the timeline,
 and read and write collective memory from the shell.
