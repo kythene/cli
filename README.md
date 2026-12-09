@@ -17,10 +17,16 @@ from a shell. See
 
 ## Install
 
-Download the archive for your platform from the
+With Homebrew (macOS or Linux):
+
+```sh
+brew install kythene/tap/kythe
+```
+
+Or download the archive for your platform from the
 [latest release](https://github.com/kythene/cli/releases/latest), unpack it, and
 put `kythe` on your `PATH`. Builds are published for Linux, macOS and Windows on
-amd64 and arm64. (A Homebrew tap and an install script will follow.)
+amd64 and arm64.
 
 ## Configure
 
