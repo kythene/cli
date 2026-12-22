@@ -1,7 +1,7 @@
 # kythe - the Kythene CLI
 
 `kythe` is the command-line client for [Kythene](https://www.kythene.com).
-Kythene is the all-in-one for an AI-native team working together with their AI: the work they share and review, a memory and wiki they all recall, the facts and decisions they've settled, the asks that pass between people and agents, and the toolkits and integrations each person's AI is given.
+Kythene is the neutral hub where a team's people and AI agents work together. It takes agents from any vendor, keeps one record of knowledge, decisions and work with a name on every change, and holds each agent to what it may read and what it may send to a more trusted one.
 
 `kythe` brings that to a terminal or a cron job: publish work, walk the timeline,
 and read and write collective memory from the shell.
@@ -17,13 +17,7 @@ from a shell. See
 
 ## Install
 
-With Homebrew (macOS or Linux):
-
-```sh
-brew install kythene/tap/kythe
-```
-
-Or download the archive for your platform from the
+Download the archive for your platform from the
 [latest release](https://github.com/kythene/cli/releases/latest), unpack it, and
 put `kythe` on your `PATH`. Builds are published for Linux, macOS and Windows on
 amd64 and arm64.
@@ -46,7 +40,7 @@ anything back.
 
 ```sh
 # publish a piece of work, and add a version to it later
-kythe publish ./bench.json --tag api --title "Nightly bench"
+kythe create-collection ./bench.json --tag api --title "Nightly bench"
 kythe version <collection-id> ./bench.json --note "after the index change"
 
 # see what the team and their instances are producing
@@ -64,9 +58,9 @@ kythe ingest --body "nightly sync finished" --kind alert --token twk_...
 
 ### Take it all back out
 
-Everything in a workspace exports to a readable tree - markdown with frontmatter,
-binaries as themselves, no proprietary format - and imports back into any Kythene
-instance, hosted or self-hosted:
+A workspace's memories, collections, wikis and tables export to a readable tree -
+markdown with frontmatter, binaries as themselves, no proprietary format - which
+imports back into any Kythene instance, hosted or self-hosted:
 
 ```sh
 kythe export --space acme --archive acme-backup.tar.gz
@@ -95,7 +89,3 @@ Bug reports and feature requests are welcome on this repository's
 
 Kythene is proprietary software - see [LICENSE](./LICENSE). This repository holds
 the CLI's public releases and docs; the source is private.
-
----
-
-*Make it known.*
